@@ -1,626 +1,880 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Syed Dabeer Ali Shah - Accountant & CMA</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syed Dabeer Ali Shah — Senior Accountant &amp; Financial Analyst (CMA)</title>
+<meta name="description" content="Syed Dabeer Ali Shah — Certified Management Accountant (CMA), Senior Accountant &amp; Financial Analyst with 8+ years across IFRS/GAAP reporting, cost control, financial modelling and business intelligence.">
+<meta name="author" content="Syed Dabeer Ali Shah">
+<meta name="theme-color" content="#1D4ED8">
+<meta property="og:title" content="Syed Dabeer Ali Shah — Senior Accountant &amp; Financial Analyst (CMA)">
+<meta property="og:description" content="8+ years in financial accounting, management reporting and cost control. QuickBooks Pro Advisor, Xero Certified, NetSuite Financial Associate.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%231D4ED8'/><text x='32' y='43' font-family='Inter,Arial' font-size='30' font-weight='700' fill='white' text-anchor='middle'>DS</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.className = 'js';</script>
+<style>
+/* =====================================================================
+   LIGHT SLATE — base
+   ===================================================================== */
+:root{
+  --bg:#F7F8FA;
+  --panel:#FFFFFF;
+  --border:#E2E6ED;
+  --ink:#0F172A;
+  --ink-2:#475569;
+  --ink-3:#64748B;
+  --accent:#1D4ED8;
+  --accent-ink:#1E3A8A;
+  --pill:#F1F5F9;
+  --radius:8px;
+  --shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 24px -12px rgba(15,23,42,.12);
+  --maxw:1120px;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+section{padding:76px 0;border-top:1px solid var(--border)}
+section:first-of-type{border-top:0}
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-            min-height: 100vh;
-            color: #333;
-        }
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--border);
+}
+.header-inner{max-width:var(--maxw);margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.brand .mark{width:28px;height:28px;border-radius:7px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;letter-spacing:.02em}
+.brand small{display:block;font-weight:500;font-size:11px;color:var(--ink-3);letter-spacing:.06em;text-transform:uppercase}
+.nav{display:flex;gap:4px;align-items:center}
+.nav a{
+  font-size:13.5px;font-weight:500;color:var(--ink-2);padding:8px 12px;border-radius:999px;
+  transition:color .2s ease,background-color .2s ease,transform .2s ease;
+}
+.nav a:hover{color:var(--ink);background:var(--pill);transform:translateY(-1px)}
+.nav a.active{color:#fff;background:var(--ink)}
+.nav .cta{
+  background:var(--accent);color:#fff;font-weight:600;margin-left:6px;
+}
+.nav .cta:hover{background:var(--accent-ink);color:#fff}
 
-        /* Navigation */
-        nav {
-            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
-            padding: 1rem 2rem;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            box-shadow: 0 2px 10px rgba(30, 58, 138, 0.1);
-            animation: slideDown 0.6s ease-out;
-        }
+/* ---------- hero ---------- */
+.hero{padding:72px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .95fr;gap:56px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--accent);background:#EEF2FF;border:1px solid #DDE4FF;
+  padding:6px 12px;border-radius:999px;
+}
+.dot{width:6px;height:6px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse-dot 2.4s infinite}
+@keyframes pulse-dot{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.hero h1{
+  font-size:clamp(2.1rem,4.6vw,3.2rem);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:18px 0 10px;
+}
+.typed-line{font-size:clamp(1.05rem,2.2vw,1.4rem);font-weight:600;color:var(--accent-ink);min-height:1.9em}
+.typed-line .k{color:var(--ink-3);font-weight:500}
+.hero p.lede{color:var(--ink-2);max-width:56ch;margin-top:14px;font-size:15.5px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;
+  padding:12px 20px;border-radius:8px;border:1px solid var(--border);background:#fff;color:var(--ink);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background-color .2s ease;
+  will-change:transform;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#CBD5E1}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+.btn svg{width:16px;height:16px;flex:0 0 16px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 
-        @keyframes slideDown {
-            from {
-                transform: translateY(-100%);
-                opacity: 0;
-            }
-            to {
-                transform: translateY(0);
-                opacity: 1;
-            }
-        }
+.photo-card{
+  position:relative;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);
+  padding:14px;box-shadow:var(--shadow);
+}
+.photo-frame{position:relative;border-radius:6px;overflow:hidden;background:#EEF2F7}
+.photo-frame img{width:100%;height:auto;aspect-ratio:686/570;object-fit:cover}
+.photo-cap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 4px 2px}
+.photo-cap strong{font-size:13.5px}
+.photo-cap span{font-size:12px;color:var(--ink-3)}
 
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+.stat{
+  background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);
+  padding:18px 16px;position:relative;overflow:hidden;
+}
+.stat .num{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;letter-spacing:-.02em;line-height:1}
+.stat .lbl{font-size:12.5px;color:var(--ink-3);margin-top:6px;font-weight:500}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-weight: 500;
-            transition: all 0.3s ease;
-            padding: 0.5rem 1rem;
-            border-radius: 5px;
-        }
+/* ---------- section heads ---------- */
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.85rem);letter-spacing:-.02em;font-weight:700}
+.sec-head p{color:var(--ink-3);font-size:14px;max-width:52ch}
+.kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:8px;display:block}
 
-        nav a:hover {
-            background: rgba(255, 255, 255, 0.2);
-            transform: translateY(-2px);
-        }
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:22px;
+  box-shadow:0 1px 2px rgba(15,23,42,.03);
+  transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s ease,border-color .25s ease;
+  will-change:transform;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#D5DBE5}
+.card h3{font-size:15.5px;font-weight:700;letter-spacing:-.01em;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.card h3 svg{width:17px;height:17px;color:var(--accent);flex:0 0 17px}
+.card .sub{font-size:13px;color:var(--ink-3);margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
 
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
-            color: white;
-            padding: 4rem 2rem;
-            text-align: center;
-            animation: fadeIn 0.8s ease-out;
-        }
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:52px}
+.tl-item{position:relative;margin-bottom:22px}
+.tl-item:last-child{margin-bottom:0}
+.tl-dot{
+  position:absolute;left:-40px;top:22px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--accent);z-index:2;
+}
+.tl-item.current .tl-dot{border-color:#22C55E}
+.tl-item.current .tl-dot::after{
+  content:"";position:absolute;inset:-3px;border-radius:50%;animation:pulse-dot 2.4s infinite;
+}
+.role-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.role-head h3{font-size:16px;font-weight:700;letter-spacing:-.01em}
+.role-head .co{font-size:13.5px;color:var(--accent-ink);font-weight:600;margin-top:2px}
+.when{
+  font-size:12px;font-weight:600;color:var(--ink-2);background:var(--pill);border:1px solid var(--border);
+  padding:4px 11px;border-radius:999px;white-space:nowrap;
+}
+.when.live{background:#ECFDF5;border-color:#BBF7D0;color:#047857}
+.bullets{list-style:none;margin-top:12px;display:grid;gap:8px}
+.bullets li{position:relative;padding-left:20px;font-size:14.4px;color:var(--ink-2)}
+.bullets li::before{
+  content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:2px;
+  background:var(--accent);opacity:.55;
+}
+.progression{margin-top:14px;border-top:1px dashed var(--border);padding-top:12px}
+.progression h4{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:700;margin-bottom:8px}
+.progression li{font-size:13.4px;color:var(--ink-2);display:flex;justify-content:space-between;gap:12px;padding:3px 0}
+.progression li span:last-child{color:var(--ink-3);white-space:nowrap}
 
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-            }
-            to {
-                opacity: 1;
-            }
-        }
+/* ---------- certs ---------- */
+.cert{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--border)}
+.cert:last-child{border-bottom:0;padding-bottom:0}
+.cert .tick{
+  width:22px;height:22px;flex:0 0 22px;border-radius:50%;background:#EEF2FF;color:var(--accent);
+  display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:1px;
+}
+.cert b{font-size:14.4px;font-weight:600;display:block}
+.cert small{font-size:12.6px;color:var(--ink-3)}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  padding:3px 9px;border-radius:999px;background:#FFF7ED;color:#C2410C;border:1px solid #FED7AA;margin-left:8px}
+.badge.ok{background:#ECFDF5;color:#047857;border-color:#BBF7D0}
 
-        .hero-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3rem;
-            align-items: center;
-        }
+/* ---------- contact ---------- */
+.contact-card{
+  background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:32px;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;
+}
+.contact-list{display:grid;gap:14px}
+.cline{display:flex;gap:13px;align-items:center}
+.cline .ico{width:38px;height:38px;flex:0 0 38px;border-radius:9px;background:#EEF2FF;color:var(--accent);display:grid;place-items:center}
+.cline .ico svg{width:18px;height:18px}
+.cline .k{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:700}
+.cline .v{font-size:15px;font-weight:600;color:var(--ink);word-break:break-word}
+.cline a.v:hover{color:var(--accent)}
 
-        .hero-text h1 {
-            font-size: 3rem;
-            margin-bottom: 0.5rem;
-            animation: slideInLeft 0.8s ease-out;
-        }
+/* ---------- footer ---------- */
+footer{background:#fff;border-top:1px solid var(--border);padding:28px 0;margin-top:8px}
+.foot{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--ink-3)}
+.foot a{color:var(--ink-2)}
+.foot a:hover{color:var(--accent)}
 
-        @keyframes slideInLeft {
-            from {
-                transform: translateX(-50px);
-                opacity: 0;
-            }
-            to {
-                transform: translateX(0);
-                opacity: 1;
-            }
-        }
+/* =====================================================================
+   ANIMATION LAYER — authored by Gemini (advisory layer, 2026-09-14)
+   ===================================================================== */
+/* ---- 0. FALLBACK & BASE SETUP ---- */
+.no-js .reveal,
+.no-js .timeline-spine {
+  opacity: 1 !important;
+  transform: none !important;
+  height: 100% !important;
+}
+#scroll-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: #1D4ED8;
+  width: 0%;
+  will-change: width;
+  transition: width 0.05s linear;
+}
+/* ---- 1. SCROLL REVEAL & STAGGER ---- */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.stagger-parent .reveal:nth-child(1) { transition-delay: 0.05s; }
+.stagger-parent .reveal:nth-child(2) { transition-delay: 0.12s; }
+.stagger-parent .reveal:nth-child(3) { transition-delay: 0.19s; }
+.stagger-parent .reveal:nth-child(4) { transition-delay: 0.26s; }
+.stagger-parent .reveal:nth-child(5) { transition-delay: 0.33s; }
+.stagger-parent .reveal:nth-child(6) { transition-delay: 0.40s; }
+/* ---- 2. HERO AURORA GLOW & TYPING CURSOR ---- */
+.hero-glow-container {
+  position: relative;
+  display: inline-block;
+}
+.hero-glow-container::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(29, 78, 216, 0.18) 0%, rgba(247, 248, 250, 0) 70%);
+  animation: aurora-pulse 6s ease-in-out infinite alternate;
+  z-index: 0;
+  pointer-events: none;
+}
+.photo-glow{position:relative}
+.photo-glow::before{
+  content:"";position:absolute;inset:-18px;border-radius:22px;
+  background:radial-gradient(circle at 50% 40%, rgba(29,78,216,.22) 0%, rgba(247,248,250,0) 70%);
+  animation:aurora-pulse 6s ease-in-out infinite alternate;
+  z-index:0;pointer-events:none;
+}
+@keyframes aurora-pulse {
+  0%   { transform: scale(0.95); opacity: 0.6; }
+  100% { transform: scale(1.12); opacity: 1; }
+}
+.typed-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  background-color: #1D4ED8;
+  vertical-align: -0.15em;
+  margin-left: 2px;
+  animation: blink 0.8s infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0; }
+}
+/* ---- 3. CARD SPOTLIGHT & HOVER EFFECTS ---- */
+.card-spotlight {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid #E2E6ED;
+  border-radius: 8px;
+  overflow: hidden;
+  --mouse-x: -500px;
+  --mouse-y: -500px;
+}
+.card-spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    600px circle at var(--mouse-x) var(--mouse-y),
+    rgba(29, 78, 216, 0.06),
+    transparent 40%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+.tag-pill {
+  display: inline-block;
+  background: #F1F5F9;
+  color: #0F172A;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  will-change: transform;
+}
+.tag-pill:hover {
+  transform: translateY(-2px);
+  background: #1D4ED8;
+  color: #FFFFFF;
+}
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.25) 50%,
+    transparent 70%
+  );
+  transform: rotate(30deg) translateX(-100%);
+  transition: transform 0.75s ease;
+  pointer-events: none;
+}
+.btn-shine:hover::after {
+  transform: rotate(30deg) translateX(100%);
+}
+/* ---- 4. TIMELINE DRAW ---- */
+.timeline {
+  position: relative;
+}
+.timeline-spine {
+  position: absolute;
+  left: 20px;
+  top: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #1D4ED8 0%, #60A5FA 100%);
+  height: 100%;
+  will-change: height;
+  transition: height 0.1s linear;
+}
+.js .timeline-spine{ height: 0%; }
+.timeline::before{
+  content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:var(--border);z-index:0;
+}
+/* ---- 5. ACCESSIBILITY (PREFERS-REDUCED-MOTION) ---- */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .tag-pill,
+  .btn-shine::after,
+  .hero-glow-container::before,
+  #scroll-progress,
+  .timeline-spine {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  .timeline-spine { height: 100% !important; }
+  .typed-cursor { animation: none; opacity: 0; }
+  .dot, .tl-item.current .tl-dot::after { animation: none; }
+}
 
-        .hero-text .title {
-            font-size: 1.5rem;
-            color: #e0e7ff;
-            margin-bottom: 1.5rem;
-            animation: slideInLeft 0.8s ease-out 0.1s both;
-        }
-
-        .hero-text p {
-            font-size: 1rem;
-            line-height: 1.6;
-            margin-bottom: 2rem;
-            color: #e0e7ff;
-            animation: slideInLeft 0.8s ease-out 0.2s both;
-        }
-
-        .hero-image {
-            animation: slideInRight 0.8s ease-out;
-        }
-
-        @keyframes slideInRight {
-            from {
-                transform: translateX(50px);
-                opacity: 0;
-            }
-            to {
-                transform: translateX(0);
-                opacity: 1;
-            }
-        }
-
-        .hero-image img {
-            width: 100%;
-            max-width: 300px;
-            border-radius: 15px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .hero-image img:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
-        }
-
-        .cta-button {
-            display: inline-block;
-            background: white;
-            color: #1e3a8a;
-            padding: 0.8rem 2rem;
-            border-radius: 50px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            animation: slideInLeft 0.8s ease-out 0.3s both;
-        }
-
-        .cta-button:hover {
-            transform: scale(1.05);
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        /* Container */
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        /* Sections */
-        section {
-            background: white;
-            margin: 2rem 0;
-            padding: 3rem;
-            border-radius: 10px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-            animation: fadeInUp 0.8s ease-out;
-        }
-
-        @keyframes fadeInUp {
-            from {
-                transform: translateY(30px);
-                opacity: 0;
-            }
-            to {
-                transform: translateY(0);
-                opacity: 1;
-            }
-        }
-
-        h2 {
-            color: #1e3a8a;
-            font-size: 2rem;
-            margin-bottom: 2rem;
-            padding-bottom: 1rem;
-            border-bottom: 3px solid #3b82f6;
-            display: inline-block;
-        }
-
-        h3 {
-            color: #1e3a8a;
-            font-size: 1.3rem;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        /* About Section */
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-        }
-
-        .about-content p {
-            line-height: 1.8;
-            color: #555;
-        }
-
-        /* Skills Section */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-
-        .skill-category {
-            background: linear-gradient(135deg, #f0f4ff 0%, #e0e7ff 100%);
-            padding: 1.5rem;
-            border-radius: 8px;
-            border-left: 4px solid #3b82f6;
-            transition: all 0.3s ease;
-        }
-
-        .skill-category:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 5px 20px rgba(59, 130, 246, 0.2);
-        }
-
-        .skill-category h4 {
-            color: #1e3a8a;
-            margin-bottom: 1rem;
-            font-size: 1.1rem;
-        }
-
-        .skill-category ul {
-            list-style: none;
-        }
-
-        .skill-category li {
-            color: #555;
-            margin-bottom: 0.5rem;
-            padding-left: 1.5rem;
-            position: relative;
-        }
-
-        .skill-category li:before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #3b82f6;
-            font-weight: bold;
-        }
-
-        /* Experience Section */
-        .experience-item {
-            margin-bottom: 2rem;
-            padding-bottom: 2rem;
-            border-bottom: 1px solid #e0e7ff;
-        }
-
-        .experience-item:last-child {
-            border-bottom: none;
-        }
-
-        .job-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: start;
-            margin-bottom: 0.5rem;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .job-title {
-            color: #1e3a8a;
-            font-size: 1.3rem;
-            font-weight: 600;
-        }
-
-        .job-company {
-            color: #3b82f6;
-            font-weight: 500;
-        }
-
-        .job-date {
-            color: #888;
-            font-size: 0.9rem;
-            font-style: italic;
-        }
-
-        .job-description {
-            color: #555;
-            line-height: 1.7;
-            margin-top: 1rem;
-        }
-
-        .job-description li {
-            margin-left: 2rem;
-            margin-bottom: 0.5rem;
-        }
-
-        /* Education Section */
-        .education-item {
-            margin-bottom: 1.5rem;
-            padding: 1rem;
-            background: #f8fafc;
-            border-radius: 8px;
-            border-left: 4px solid #3b82f6;
-        }
-
-        .education-item h4 {
-            color: #1e3a8a;
-            margin-bottom: 0.3rem;
-        }
-
-        .education-item p {
-            color: #555;
-            font-size: 0.95rem;
-        }
-
-        /* Contact Section */
-        .contact-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .contact-item {
-            text-align: center;
-            padding: 1.5rem;
-            background: linear-gradient(135deg, #f0f4ff 0%, #e0e7ff 100%);
-            border-radius: 8px;
-            transition: all 0.3s ease;
-        }
-
-        .contact-item:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 5px 20px rgba(59, 130, 246, 0.2);
-        }
-
-        .contact-item strong {
-            color: #1e3a8a;
-            display: block;
-            margin-bottom: 0.5rem;
-        }
-
-        .contact-item a {
-            color: #3b82f6;
-            text-decoration: none;
-            transition: all 0.3s ease;
-        }
-
-        .contact-item a:hover {
-            color: #1e3a8a;
-            text-decoration: underline;
-        }
-
-        /* Footer */
-        footer {
-            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
-            color: white;
-            text-align: center;
-            padding: 2rem;
-            margin-top: 3rem;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .hero-content,
-            .about-content {
-                grid-template-columns: 1fr;
-            }
-
-            .hero-text h1 {
-                font-size: 2rem;
-            }
-
-            nav ul {
-                gap: 1rem;
-            }
-
-            section {
-                padding: 2rem;
-            }
-
-            h2 {
-                font-size: 1.5rem;
-            }
-
-            .job-header {
-                flex-direction: column;
-            }
-        }
-    </style>
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .photo-card{max-width:420px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .contact-card{grid-template-columns:1fr;gap:24px;padding:24px}
+}
+@media (max-width:760px){
+  section{padding:56px 0}
+  .nav{display:none}
+  .timeline{padding-left:38px}
+  .timeline::before,.timeline-spine{left:12px}
+  .tl-dot{left:-33px}
+  .header-inner{height:58px}
+}
+@media print{
+  .site-header,.hero-actions,.btn,.foot a{display:none}
+  body{background:#fff}
+  section{page-break-inside:avoid;border-top:1px solid #ddd;padding:18px 0}
+  .card,.contact-card,.photo-card{box-shadow:none}
+  .js .reveal{opacity:1!important;transform:none!important}
+}
+</style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Home">
+      <span class="mark">DS</span>
+      <span>Syed Dabeer Ali Shah<small>CMA &middot; Financial Reporting</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#summary">Summary</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="mailto:dabeerali0010@gmail.com" class="cta">Email me</a>
     </nav>
+  </div>
+  <div id="scroll-progress"></div>
+</header>
 
-    <!-- Hero Section -->
-    <div class="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1>Syed Dabeer Ali Shah</h1>
-                <div class="title">Certified Management Accountant (CMA)</div>
-                <p>Results-driven accounting and finance professional with 7+ years of diverse experience across multiple industries. Specialized in financial reporting, cost accounting, and business intelligence solutions.</p>
-                <a href="#contact" class="cta-button">Get In Touch</a>
-            </div>
-            <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop" alt="Syed Dabeer Ali Shah" style="object-fit: cover; width: 100%; height: auto;">
-            </div>
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow"><span class="dot"></span> Open to accounting &amp; financial-analysis roles</span>
+        <h1>Syed Dabeer Ali Shah</h1>
+        <div class="typed-line"><span class="k">I work as a </span><span id="typed-text"></span><span class="typed-cursor"></span></div>
+        <p class="lede">
+          Certified Management Accountant (CMA) with 8+ years of full-cycle accounting, management reporting
+          and cost-control experience across real estate, restaurant chains, telecom, retail tech, advertising
+          and solar energy &mdash; currently in a digital-wellness organisation reporting under IFRS/GAAP.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary btn-shine" href="mailto:dabeerali0010@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            Email me
+          </a>
+          <a class="btn" href="tel:+923123290096">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+            +92 312 329 0096
+          </a>
+          <a class="btn" href="#experience">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h12"/></svg>
+            View experience
+          </a>
         </div>
+        <div class="hero-meta">
+          <span class="tag-pill">QuickBooks Pro Advisor</span>
+          <span class="tag-pill">Xero Certified Associate</span>
+          <span class="tag-pill">NetSuite Financial Associate</span>
+          <span class="tag-pill">Fathom Advisor</span>
+        </div>
+      </div>
+
+      <div class="photo-card reveal card-spotlight">
+        <div class="photo-glow">
+          <div class="photo-frame">
+            <img src="Profile.jpg.png" alt="Portrait of Syed Dabeer Ali Shah" width="686" height="570" loading="eager">
+          </div>
+        </div>
+        <div class="photo-cap">
+          <strong>Hyderabad, Pakistan</strong>
+          <span>Remote-friendly &middot; US/CA hours</span>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <!-- Main Container -->
-    <div class="container">
-        <!-- About Section -->
-        <section id="about">
-            <h2>Professional Summary</h2>
-            <div class="about-content">
-                <div>
-                    <p>Results-driven and detail-oriented accounting and finance professional with 7+ years of diverse experience across various industries. Currently working as an Accountant at Accountimize Inc., managing corporate client portfolios including Repair & Maintenance Services and Health & Fitness Solutions.</p>
-                </div>
-                <div>
-                    <p>A Certified Management Accountant (CMA) with deep expertise in financial accounting, management reporting, and cost control. Proficient in Excel-based financial modeling, big data analysis, Power BI, Tableau, and QuickBooks. Experienced in freelancing financial modeling projects to empower businesses with data-driven decisions.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills">
-            <h2>Core Competencies</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h4>Financial Expertise</h4>
-                    <ul>
-                        <li>Financial Accounting & Reporting (IFRS/GAAP)</li>
-                        <li>Cost Accounting & Variance Analysis</li>
-                        <li>Budgeting, Forecasting & Modeling</li>
-                        <li>Tax Compliance & Filings</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h4>Technical Skills</h4>
-                    <ul>
-                        <li>Advanced MS Excel & Google Sheets</li>
-                        <li>Power BI & Tableau</li>
-                        <li>QuickBooks (Pro Advisor Certified)</li>
-                        <li>SAP, Oracle, NetSuite, Zoho</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h4>Professional Skills</h4>
-                    <ul>
-                        <li>Team Leadership & Coordination</li>
-                        <li>Business Intelligence & Analytics</li>
-                        <li>Audit & Compliance Management</li>
-                        <li>Client Portfolio Management</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience">
-            <h2>Professional Experience</h2>
-
-            <div class="experience-item">
-                <div class="job-header">
-                    <div>
-                        <div class="job-title">Accountant (Corporate Clients)</div>
-                        <div class="job-company">Accountimize Inc.</div>
-                    </div>
-                    <div class="job-date">Feb 2023 - Present</div>
-                </div>
-                <ul class="job-description">
-                    <li>Support accounting and reporting for diverse industries including Repair & Maintenance Services and Health & Fitness Solutions</li>
-                    <li>Prepare and review monthly and annual financial statements in accordance with IFRS/GAAP standards</li>
-                    <li>Partner with onshore finance team to oversee accurate month-end and year-end closings</li>
-                    <li>Support audit engagements by assembling documentation and responding to audit queries</li>
-                    <li>Investigate financial anomalies and contribute insights for performance improvement</li>
-                    <li>Assist in preparing budgets and forecasts tailored for diverse corporate clients</li>
-                    <li>Handle filing and compliance for monthly and quarterly sales tax returns</li>
-                </ul>
-            </div>
-
-            <div class="experience-item">
-                <div class="job-header">
-                    <div>
-                        <div class="job-title">Team Lead (Financial Reporting Department)</div>
-                        <div class="job-company">Basecamp Data Solutions</div>
-                    </div>
-                    <div class="job-date">April 2021 - Feb 2023</div>
-                </div>
-                <ul class="job-description">
-                    <li>Designed and implemented accounting processes for U.S.-based businesses across multiple sectors</li>
-                    <li>Handled full-cycle finance functions for Real Estate, Restaurant Chains, Telecom, Retail Tech, Advertising & Solar Energy organizations</li>
-                    <li>Compiled and analyzed financial statements, WIP reports, ROI summaries, and KPI dashboards</li>
-                    <li>Managed full-cycle accounts payable and receivable with tax compliance</li>
-                    <li>Led preparation of annual budgets, financial forecasts, and variance analyses</li>
-                    <li>Oversaw financial audits and generated compliant reports for tax filings</li>
-                </ul>
-            </div>
-
-            <div class="experience-item">
-                <div class="job-header">
-                    <div>
-                        <div class="job-title">Financial Analyst</div>
-                        <div class="job-company">Basecamp Data Solutions</div>
-                    </div>
-                    <div class="job-date">Jan 2020 - March 2021</div>
-                </div>
-            </div>
-
-            <div class="experience-item">
-                <div class="job-header">
-                    <div>
-                        <div class="job-title">Data Analyst (Accounting Department)</div>
-                        <div class="job-company">Basecamp Data Solutions</div>
-                    </div>
-                    <div class="job-date">Sept 2019 - Dec 2019</div>
-                </div>
-            </div>
-
-            <div class="experience-item">
-                <div class="job-header">
-                    <div>
-                        <div class="job-title">Accountant</div>
-                        <div class="job-company">Gexton Inc.</div>
-                    </div>
-                    <div class="job-date">April 2018 - Sept 2019</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education Section -->
-        <section id="education">
-            <h2>Education & Certifications</h2>
-            
-            <h3>Degrees</h3>
-            <div class="education-item">
-                <h4>Master of Commerce</h4>
-                <p>University of Sindh Jamshoro</p>
-            </div>
-            <div class="education-item">
-                <h4>Bachelor of Commerce</h4>
-                <p>University of Sindh Jamshoro</p>
-            </div>
-            <div class="education-item">
-                <h4>Diploma in Computers and Business Management</h4>
-                <p>STEVTA</p>
-            </div>
-
-            <h3 style="margin-top: 2rem;">Professional Certifications</h3>
-            <div class="education-item">
-                <h4>Certified Cost & Management Accountant (CMA)</h4>
-                <p>ICMAP - Operational, Managerial & Strategic Levels</p>
-            </div>
-            <div class="education-item">
-                <h4>QuickBooks Pro Advisor</h4>
-                <p>Intuit</p>
-            </div>
-            <div class="education-item">
-                <h4>Karbon Expert</h4>
-                <p>Karbon</p>
-            </div>
-            <div class="education-item">
-                <h4>Certified in Stock Market Trading</h4>
-                <p>ICMAP</p>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2>Get In Touch</h2>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <strong>📍 Location</strong>
-                    <p>Latifabad, Hyderabad, Pakistan</p>
-                </div>
-                <div class="contact-item">
-                    <strong>📱 Phone</strong>
-                    <a href="tel:+923123290096">+92 312 3290096</a>
-                </div>
-                <div class="contact-item">
-                    <strong>✉️ Email</strong>
-                    <p>Contact via phone or LinkedIn</p>
-                </div>
-            </div>
-        </section>
+  <!-- ================= STATS ================= -->
+  <section style="padding-top:0;border-top:0">
+    <div class="wrap">
+      <div class="stats stagger-parent">
+        <div class="stat reveal card-spotlight"><div class="num" data-counter data-target="8" data-suffix="+">0</div><div class="lbl">Years in accounting &amp; finance</div></div>
+        <div class="stat reveal card-spotlight"><div class="num" data-counter data-target="6" data-suffix="">0</div><div class="lbl">Industries served (US &amp; Canada)</div></div>
+        <div class="stat reveal card-spotlight"><div class="num" data-counter data-target="9" data-suffix="">0</div><div class="lbl">Certifications &amp; licences</div></div>
+        <div class="stat reveal card-spotlight"><div class="num" data-counter data-target="4" data-suffix="">0</div><div class="lbl">ERP &amp; BI platforms</div></div>
+      </div>
     </div>
+  </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2024 Syed Dabeer Ali Shah. All rights reserved. | Professional CV Website</p>
-    </footer>
+  <!-- ================= SUMMARY ================= -->
+  <section id="summary">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">01 &mdash; Professional summary</span>
+          <h2>Numbers that hold up under audit</h2>
+        </div>
+        <p>Eight years of closing books, reconciling accounts and explaining the variance behind every figure.</p>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal card-spotlight">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg> Where I am now</h3>
+          <p style="color:var(--ink-2);font-size:14.6px">
+            Senior Accountant at <strong>LifeSpeak Inc. (Canada)</strong>, a digital-wellness organisation, where I own
+            full-cycle accounting, monthly/quarterly/yearly financial statements and the month-end and year-end close
+            with the onshore finance team &mdash; under IFRS/GAAP.
+          </p>
+        </article>
+        <article class="card reveal card-spotlight">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6Z"/><path d="m9 12 2 2 4-4"/></svg> What I bring</h3>
+          <p style="color:var(--ink-2);font-size:14.6px">
+            IFRS/GAAP reporting, cost accounting and variance analysis, budgeting and forecasting, Excel-based financial
+            modelling, and BI reporting in Power BI / Tableau. Also certified as a
+            <strong>QuickBooks Pro Advisor</strong> and <strong>Fathom Advisor</strong>, and experienced in SAP, Oracle,
+            NetSuite and Zoho.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">02 &mdash; Capabilities</span>
+          <h2>Core competencies</h2>
+        </div>
+        <p>The stack behind the reporting: accounting standards, cost control, modelling and the tools that deliver it.</p>
+      </div>
+      <div class="grid-3 stagger-parent">
+        <article class="card reveal card-spotlight">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 12h8M8 17h5"/></svg> Financial accounting</h3>
+          <div class="sub">Reporting that closes on time</div>
+          <div class="tags">
+            <span class="tag-pill">Financial Accounting &amp; Reporting (IFRS/GAAP)</span>
+            <span class="tag-pill">Month-end &amp; year-end close</span>
+            <span class="tag-pill">Reconciliations &amp; accruals</span>
+            <span class="tag-pill">Journal entries</span>
+            <span class="tag-pill">Audit support &amp; schedules</span>
+          </div>
+        </article>
+        <article class="card reveal card-spotlight">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M7 16V9M12 16V5M17 16v-4"/></svg> Management reporting</h3>
+          <div class="sub">Figures leadership actually uses</div>
+          <div class="tags">
+            <span class="tag-pill">Cost accounting &amp; variance analysis</span>
+            <span class="tag-pill">Budgeting &amp; forecasting</span>
+            <span class="tag-pill">Financial modelling (Excel)</span>
+            <span class="tag-pill">WIP &amp; ROI reporting</span>
+            <span class="tag-pill">KPI dashboards</span>
+          </div>
+        </article>
+        <article class="card reveal card-spotlight">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16v16H4z"/><path d="M9 9h6v6H9z"/></svg> Systems &amp; working capital</h3>
+          <div class="sub">Tools, controls, cash conversion</div>
+          <div class="tags">
+            <span class="tag-pill">QuickBooks Online (Pro Advisor)</span>
+            <span class="tag-pill">Xero Certified Associate</span>
+            <span class="tag-pill">NetSuite Financial Associate</span>
+            <span class="tag-pill">SAP &amp; Oracle</span>
+            <span class="tag-pill">Power BI &amp; Tableau</span>
+            <span class="tag-pill">AR/AP &amp; cash-flow management</span>
+            <span class="tag-pill">Tax &amp; regulatory compliance</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">03 &mdash; Experience</span>
+          <h2>Career timeline</h2>
+        </div>
+        <p>Eight years, one through-line: accurate books, clear reports, and controls that survive an audit.</p>
+      </div>
+
+      <div class="timeline" id="timeline-container">
+        <div class="timeline-spine" id="timeline-spine"></div>
+
+        <div class="tl-item current reveal">
+          <span class="tl-dot"></span>
+          <div class="card card-spotlight">
+            <div class="role-head">
+              <div>
+                <h3>Senior Accountant</h3>
+                <div class="co">LifeSpeak Inc. &mdash; Canada (Digital wellness)</div>
+              </div>
+              <span class="when live">Feb 2023 &ndash; Present</span>
+            </div>
+            <ul class="bullets">
+              <li>Manage full-cycle accounting for a digital-wellness organisation, ensuring accurate reporting under IFRS/GAAP.</li>
+              <li>Prepare and review monthly, quarterly and annual financial statements and management reports.</li>
+              <li>Partner with the onshore finance team on month-end and year-end close: reconciliations, accruals and journal entries.</li>
+              <li>Support internal and external audits with schedules, documentation and responses to auditor inquiries.</li>
+              <li>Develop and maintain budgets, forecasts and variance analyses for strategic planning and cost control.</li>
+              <li>Oversee AR/AP functions to optimise working capital and cash-flow management.</li>
+              <li>Facilitate AR collections by engaging directly with corporate clients and liaising with the AR team.</li>
+              <li>Ensure compliance with tax regulations and internal financial controls across multiple jurisdictions.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span>
+          <div class="card card-spotlight">
+            <div class="role-head">
+              <div>
+                <h3>Team Lead &mdash; Financial Reporting Department</h3>
+                <div class="co">Oxiliry (rebranded from Basecamp Data Solutions)</div>
+              </div>
+              <span class="when">Apr 2021 &ndash; Feb 2023</span>
+            </div>
+            <ul class="bullets">
+              <li>Designed and implemented accounting processes for U.S.-based businesses under the Director of Finance.</li>
+              <li>Handled full-cycle finance functions for real estate, restaurant chains, telecom, retail tech, advertising (signage) and solar energy clients.</li>
+              <li>Compiled and analysed financial statements, WIP reports, ROI summaries and KPI dashboards across sectors.</li>
+              <li>Managed full-cycle AP and AR, including W-9 forms, tax compliance and special reporting needs.</li>
+              <li>Led preparation of annual budgets, financial forecasts and variance analyses.</li>
+              <li>Oversaw financial audits and generated compliant reports for tax filings.</li>
+            </ul>
+            <div class="progression">
+              <h4>Progression at Oxiliry</h4>
+              <ul>
+                <li><span>Senior Financial Analyst (Financial Reporting Dept) &mdash; promoted</span><span>2020 &ndash; 2021</span></li>
+                <li><span>Financial Analyst (Accounting Dept)</span><span>Sep 2019 &ndash; Dec 2019</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span>
+          <div class="card card-spotlight">
+            <div class="role-head">
+              <div>
+                <h3>Accountant</h3>
+                <div class="co">Gexton Inc.</div>
+              </div>
+              <span class="when">Apr 2018 &ndash; Sep 2019</span>
+            </div>
+            <ul class="bullets">
+              <li>Handled day-to-day bookkeeping, ledger maintenance and account reconciliations.</li>
+              <li>Prepared supporting schedules and reports that fed the monthly reporting pack.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">04 &mdash; Education &amp; certifications</span>
+          <h2>Credentials</h2>
+        </div>
+        <p>Formal accounting education plus vendor and standards certifications &mdash; continuously added to.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reveal card-spotlight">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg> Degrees</h3>
+          <div class="sub">University of Sindh, Jamshoro</div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Master's in Accounting</b><small>University of Sindh, Jamshoro</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Bachelor's in Accounting</b><small>University of Sindh, Jamshoro</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>MBA</b><span class="badge">In progress</span><small>Saylor.org University</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Diploma in Computers &amp; Business Management</b><small>STEVTA</small></span></div>
+        </article>
+
+        <article class="card reveal card-spotlight">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="9" r="6"/><path d="m8.2 14.5-1.4 7L12 19l5.2 2.5-1.4-7"/></svg> Certifications</h3>
+          <div class="sub">Accounting bodies, ERP vendors &amp; market data</div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Certified Cost &amp; Management Accountant (CMA)</b><small>ICMAP &mdash; Operational, Managerial &amp; Strategic levels</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>QuickBooks Pro Advisor</b><small>Intuit</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Xero Certified Associate</b><small>Xero</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>NetSuite Financial Associate</b><small>Oracle</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Fathom Advisor</b><small>Fathom</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Certificate in IFRS</b><span class="badge">In progress</span><small>Deloitte</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Advanced Business Intelligence &amp; Analytics</b><small>Saylor.org University</small></span></div>
+          <div class="cert"><span class="tick">&#10003;</span><span><b>Certified in Stock Market Trading</b><small>ICMAP</small></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">05 &mdash; Contact</span>
+          <h2>Let's talk numbers</h2>
+        </div>
+        <p>Open to senior accountant, financial analyst and reporting roles &mdash; remote or on-site.</p>
+      </div>
+
+      <div class="contact-card reveal card-spotlight">
+        <div class="contact-list">
+          <div class="cline">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span>
+            <span><span class="k">Email</span><a class="v" href="mailto:dabeerali0010@gmail.com">dabeerali0010@gmail.com</a></span>
+          </div>
+          <div class="cline">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <span><span class="k">Phone / WhatsApp</span><a class="v" href="tel:+923123290096">+92 312 329 0096</a></span>
+          </div>
+          <div class="cline">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span><span class="k">Location</span><span class="v">Hyderabad, Pakistan &middot; works US / Canada hours</span></span>
+          </div>
+        </div>
+        <div>
+          <div class="card" style="background:#F8FAFF;border-color:#DDE4FF">
+            <h3 style="margin-bottom:10px">Currently available</h3>
+            <p style="font-size:14.4px;color:var(--ink-2)">
+              Taking on senior accounting and financial-analysis engagements. Send the role details or a calendar
+              link and I'll reply with availability the same day.
+            </p>
+            <div class="hero-actions" style="margin-top:18px">
+              <a class="btn primary btn-shine" href="mailto:dabeerali0010@gmail.com?subject=Role%20opportunity%20%E2%80%94%20Senior%20Accountant%20%2F%20Financial%20Analyst">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+                Send role details
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>&copy; <span id="yr">2026</span> Syed Dabeer Ali Shah &middot; CMA &middot; Senior Accountant &amp; Financial Analyst</span>
+    <span><a href="mailto:dabeerali0010@gmail.com">dabeerali0010@gmail.com</a> &middot; <a href="tel:+923123290096">+92 312 329 0096</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Safety: if anything below throws, reveal everything so no content stays hidden.
+  function revealAll() {
+    document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("is-visible"); });
+    var spine = document.getElementById("timeline-spine");
+    if (spine) spine.style.height = "100%";
+  }
+
+  try {
+    document.getElementById("yr").textContent = new Date().getFullYear();
+
+    /* ---------- 1. SCROLL REVEAL (IntersectionObserver) ---------- */
+    var revealEls = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      var revealObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObs.unobserve(entry.target);
+          }
+        });
+      }, { root: null, rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+      revealEls.forEach(function (el) { revealObs.observe(el); });
+    } else {
+      revealAll();
+    }
+
+    /* ---------- 2. ANIMATED COUNTERS ---------- */
+    function runCounter(el) {
+      var target = parseFloat(el.dataset.target || "0");
+      var suffix = el.dataset.suffix || "";
+      var prefix = el.dataset.prefix || "";
+      var decimals = parseInt(el.dataset.decimals || "0", 10);
+      if (prefersReducedMotion) { el.textContent = prefix + target.toFixed(decimals) + suffix; return; }
+      var duration = 1400, start = null;
+      function step(ts) {
+        if (start === null) start = ts;
+        var p = Math.min((ts - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - p, 3); // easeOutCubic
+        el.textContent = prefix + (target * eased).toFixed(decimals) + suffix;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+    var counterEls = document.querySelectorAll("[data-counter]");
+    if ("IntersectionObserver" in window && !prefersReducedMotion) {
+      var counterObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { runCounter(entry.target); counterObs.unobserve(entry.target); }
+        });
+      }, { threshold: 0.5 });
+      counterEls.forEach(function (el) { counterObs.observe(el); });
+    } else {
+      counterEls.forEach(runCounter);
+    }
+
+    /* ---------- 3. HERO TYPING EFFECT ---------- */
+    var typedTarget = document.getElementById("typed-text");
+    var titles = ["Senior Accountant", "Financial Analyst", "Certified Management Accountant", "Financial Reporting Lead"];
+    if (typedTarget && !prefersReducedMotion) {
+      var titleIdx = 0, charIdx = 0, deleting = false;
+      var typeSpeed = 55, deleteSpeed = 28, holdFull = 1500, holdEmpty = 350;
+      (function typeLoop() {
+        var current = titles[titleIdx];
+        charIdx += deleting ? -1 : 1;
+        typedTarget.textContent = current.substring(0, charIdx);
+        var delay = deleting ? deleteSpeed : typeSpeed;
+        if (!deleting && charIdx === current.length) { delay = holdFull; deleting = true; }
+        else if (deleting && charIdx === 0) { deleting = false; titleIdx = (titleIdx + 1) % titles.length; delay = holdEmpty; }
+        setTimeout(typeLoop, delay);
+      })();
+    } else if (typedTarget) {
+      typedTarget.textContent = titles[0];
+    }
+
+    /* ---------- 4. SPOTLIGHT CURSOR ON CARDS ---------- */
+    document.querySelectorAll(".card-spotlight").forEach(function (card) {
+      card.addEventListener("mousemove", function (e) {
+        var rect = card.getBoundingClientRect();
+        card.style.setProperty("--mouse-x", (e.clientX - rect.left) + "px");
+        card.style.setProperty("--mouse-y", (e.clientY - rect.top) + "px");
+      });
+    });
+
+    /* ---------- 5. THROTTLED SCROLL: progress bar + timeline draw ---------- */
+    var progressBar = document.getElementById("scroll-progress");
+    var spine = document.getElementById("timeline-spine");
+    var timelineBox = document.getElementById("timeline-container");
+    var ticking = false;
+
+    function onScroll() {
+      if (progressBar) {
+        var y = document.documentElement.scrollTop || document.body.scrollTop;
+        var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        progressBar.style.width = (h > 0 ? (y / h) * 100 : 0) + "%";
+      }
+      if (spine && timelineBox && !prefersReducedMotion) {
+        var rect = timelineBox.getBoundingClientRect();
+        var progress = ((window.innerHeight / 2) - rect.top) / rect.height * 100;
+        spine.style.height = Math.max(0, Math.min(100, progress)) + "%";
+      }
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () {
+      if (!ticking) { window.requestAnimationFrame(onScroll); ticking = true; }
+    }, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    onScroll();
+
+    /* ---------- 6. ACTIVE NAV LINK ---------- */
+    var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav a[href^='#']"));
+    var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute("href")); });
+    if ("IntersectionObserver" in window) {
+      var navObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach(function (a, i) {
+            a.classList.toggle("active", sections[i] === entry.target);
+          });
+        });
+      }, { rootMargin: "-45% 0px -50% 0px" });
+      sections.forEach(function (s) { if (s) navObs.observe(s); });
+    }
+  } catch (err) {
+    revealAll();
+  }
+})();
+</script>
 </body>
 </html>
